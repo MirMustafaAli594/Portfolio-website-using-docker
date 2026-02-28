@@ -1,0 +1,134 @@
+/* ========================= */
+/* GLOBAL STYLES */
+/* ========================= */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+/* ========================= */
+/* MAIN PAGE */
+/* ========================= */
+
+body.main-page {
+    background-color: #dcdcdc;
+}
+
+.container {
+    padding-top: 100px;
+}
+
+.main-title {
+    font-size: 48px;
+    color: #3e5f68;
+    text-shadow: 4px 4px #aab8bf;
+    margin-bottom: 80px;
+}
+
+.button-group {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+
+.big-btn {
+    display: inline-block;
+    padding: 25px 40px;
+    background: #f0f0f0;
+    color: #0f4c5c;
+    font-size: 28px;
+    text-decoration: none;
+    border-radius: 15px;
+    box-shadow: 8px 8px #000;
+    transition: 0.2s ease;
+}
+
+.big-btn:hover {
+    transform: translateY(-5px);
+}
+
+/* ========================= */
+/* CREDENTIALS PAGE */
+/* ========================= */
+
+body.credentials-page {
+    background-color: #2ea7a0;
+    color: #1f3c44;
+}
+
+.credentials-container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 80px 20px;
+}
+
+.credentials-container h1 {
+    font-size: 48px;
+    margin-bottom: 30px;
+}
+
+.description {
+    max-width: 700px;
+    margin: 0 auto 60px;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* ========================= */
+/* ZIG-ZAG LAYOUT */
+/* ========================= */
+
+.zigzag {
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+    margin-top: 60px;
+}
+
+/* ========================= */
+/* CREDENTIAL CARDS */
+/* ========================= */
+
+.credential-card {
+    width: 320px;
+    padding: 50px 25px;
+    border-radius: 18px;
+    font-size: 26px;
+    font-weight: bold;
+    color: #1f3c44;
+    position: relative;
+
+    background-color: #c5ff5e;
+
+    /* Corner Diagonal Shapes */
+    background-image:
+        linear-gradient(135deg, #1f8f9d 40px, transparent 0),
+        linear-gradient(-45deg, #1f8f9d 40px, transparent 0);
+    background-position: top left, bottom right;
+    background-repeat: no-repeat;
+    background-size: 80px 80px;
+
+    box-shadow: 10px 10px #1f3c44;
+    transition: 0.3s ease;
+}
+
+/* Zig-Zag Alignment */
+
+.credential-card.left {
+    align-self: flex-start;
+    margin-left: 100px;
+}
+
+.credential-card.right {
+    align-self: flex-end;
+    margin-right: 100px;
+}
+
+/* Hover Effect */
+
+.credential-card:hover {
+    transform: translateY(-12px);
+}
